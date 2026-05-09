@@ -1,213 +1,187 @@
+
 <div align="center">
-  <!-- Dynamic Header with Particles -->
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:667eea,50:764ba2,100:f093fb&height=300&section=header&text=Devanand%20Puzhakkool&fontSize=50&fontColor=auto&animation=fadeIn&fontAlignY=40&desc=Architect%20of%20Digital%20Innovation&descAlignY=65&descSize=20"/>
-  <!-- Animated Coding Visuals --> 
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--                  COSMIC HEADER                     -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+<img width="100%" alt="Cosmic header" src="https://capsule-render.vercel.app/api?type=wave&color=0:0a0a2e,30:0d1b4b,60:1a1a6e,100:2d0b5e&height=280&section=header&text=DEVANAND%20PUZHAKKOOL&fontSize=42&fontColor=c0c0ff&animation=twinkling&fontAlignY=45&desc=◈%20Data%20Scientist%20%20✦%20%20ML%20Engineer%20%20✦%20%20Digital%20Architect%20◈&descAlignY=65&descSize=15&descColor=8888ff"/>
+
+<br/>
+
+<!-- Cosmic visitor badge -->
+<img src="https://komarev.com/ghpvc/?username=CodeByD3v&label=✦%20Cosmic%20Visitors&color=8b5cf6&style=for-the-badge&labelColor=0a0a2e" alt="Visitors"/>
+
+<br/><br/>
+
+<!-- Typing animation — cosmic style -->
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Navigating+the+cosmos+of+data...;Turning+raw+signals+into+intelligence...;Building+ML+systems+from+the+void...;Where+algorithms+meet+imagination" alt="Typing"/>
+
 </div>
 
+---
 
-<div align ="center">
-<img src="https://media.giphy.com/media/CVtNe84hhYF9u/giphy.gif" width="280" alt="Terminal Animation" />
+<div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&color=4ECDC4&center=true&vCenter=true&multiline=true&width=600&height=180&lines=Building+Tomorrow's+Solutions;Data+Scientist+%7C+ML+Engineer;Turning+Ideas+Into+Reality" alt="Typing Animation" />
+```
+ ✦ · · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
+       T R A N S M I S S I O N   R E C E I V E D
+ ✦ · · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
+
+```
 
 </div>
 
 ```python
+# ── SIGNAL ORIGIN: KERALA, INDIA ── SECTOR: EARTH ──────────────────────────────
+
 class DevanandPuzhakkool:
-    def __init__(self):
-        self.name = "Devanand Puzhakkool"
-        self.role = "Aspiring Data Scientist & Entrepreneur"
-        self.location = "Kerala, India"
-        self.passion = ["AI/ML", "Data Engineering", "Innovation"]
-        self.current_focus = "Building scalable ML solutions"
-        self.fun_fact = "I debug with coffee and deploy with dreams"
 
-    def say_hi(self):
-        print("Thanks for visiting! Let's build something amazing together.")
+    coordinates  = "Kerala, India"
+    designation  = "Aspiring Data Scientist & Entrepreneur"
+    mission      = "Transform data into decisions, models into impact"
 
-me = DevanandPuzhakkool()
-me.say_hi() 
+    arsenal      = ["Deep Learning", "Data Engineering", "AI/ML Research"]
+    currently    = "Charting unexplored territories in LLMs & MLOps"
+    signal       = "Open to collaborations across the galaxy"
+    transmission = "I debug with coffee and deploy with dreams"
 
+    def make_contact(self):
+        return "pdevanand910@gmail.com"
+
+# ── END OF TRANSMISSION ─────────────────────────────────────────────────────────
 ```
 
-## Tech Constellation
-
-<p align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 10px;">
-
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=NumPy&logoColor=white" alt="NumPy" />
-  
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" />
-
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge" alt="Seaborn"/> 
-
- <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-  
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
- 
- <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" width="66" />
-
- <img src="https://img.shields.io/badge/Scapy-0C4B33?style=for-the-badge&logo=scapy&logoColor=white" alt="Scapy" />
- 
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=chatgpt&logoColor=white" alt="ChatGPT" />
- 	  
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-
-  
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
-  
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-
-</p>
-
-
-
 ---
-
-## Projects
-
-<p align="center">
-  <a href="https://github.com/CodeByD3v/ml-projects" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-block; margin: 0 20px; width: 280px;">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=CodeByD3v&repo=ml-projects&theme=dracula&hide_border=true&cache_seconds=7200"
-      alt="ML Projects Repo"
-      width="280"
-      style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);"
-    />
-  </a>
-
-  <a href="https://github.com/CodeByD3v/Network-Analysis" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-block; margin: 0 20px; width: 280px;">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=CodeByD3v&repo=Network-Analysis&theme=dracula&hide_border=true"
-      alt="Network Analysis Repo"
-      width="280"
-      style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);"
-    />
-  </a>
-
-  <a href="https://github.com/CodeByD3v/Weather-App" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-block; margin: 0 20px; width: 280px;">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=CodeByD3v&repo=Weather-App&theme=dracula&hide_border=true"
-      alt="Weather App Repo"
-      width="280"
-      style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);"
-    />
-  </a>
-</p>
-
----
-
-## Research & Data-Driven Insights
-
-<div align="center" style="margin-top: 15px; overflow-x: auto; border-radius: 10px; border: 1px solid #4ECDC4;">
-  <table style="border-collapse: separate; border-spacing: 0; min-width: 600px; width: 100%; border-radius: 10px;">
-
-   <thead>
-      <tr style="background-color: #4ECDC4; color: white; font-weight: 600;">
-        <th style="padding: 14px 20px; text-align: left;">Project</th>
-        <th style="padding: 14px 20px; text-align: left;">Objective</th>
-        <th style="padding: 14px 20px; text-align: left;">Key Discovery</th>
-        <th style="padding: 14px 20px; text-align: left;">Business Impact</th>
-      </tr>
-    </thead>
-
-   <tbody>
-      <tr style="background-color: #D0F0EC;">
-        <td style="padding: 14px 20px; font-weight: 600;">Swiggy Analytics</td>
-        <td style="padding: 14px 20px;">Identify high-value customer segments</td>
-        <td style="padding: 14px 20px;">Top 5% users drive 50% of revenue</td>
-        <td style="padding: 14px 20px; color: #27AE60; font-weight: 600;">+30% retention</td>
-      </tr>
-      <tr style="background-color: #B0D6CC;">
-        <td style="padding: 14px 20px; font-weight: 600;">Zomato Profitability</td>
-        <td style="padding: 14px 20px;">Optimize restaurant partnerships</td>
-        <td style="padding: 14px 20px;">Micro-cuisines yield 4x higher margins</td>
-        <td style="padding: 14px 20px; color: #27AE60; font-weight: 600;">+20% expansion</td>
-      </tr>
-    </tbody>
-
-  </table>
-</div>
-
----
-
-## GitHub Stats
-
-<div align="center" style="max-width:700px; margin:40px auto; padding:0 15px;">
-
-  <!-- Stats & Streak side by side -->
-  <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=CodeByD3v&show_icons=true&theme=react&bg_color=0D1117&title_color=4ECDC4&icon_color=667eea&text_color=ffffff&border_color=30363d&hide_border=false&border_radius=15&custom_title=GitHub%20Performance%20Metrics"
-      alt="GitHub Stats"
-      style="border-radius:15px; box-shadow:0 6px 15px rgba(0,0,0,0.15); width:320px; max-width:48%; object-fit:contain;"
-    />
-    <img
-      src="https://streak-stats.demolab.com?user=CodeByD3v&theme=react&background=0D1117&border=30363d&stroke=4ECDC4&ring=667eea&fire=ff6b6b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=4ECDC4&sideLabels=4ECDC4&dates=ffffff&border_radius=15"
-      alt="GitHub Streak"
-      style="border-radius:15px; box-shadow:0 6px 15px rgba(0,0,0,0.15); width:320px; max-width:48%; object-fit:contain;"
-    />
-  </div>
-
-  <!-- Top languages donut chart -->
-  <div style="margin-top:36px;">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeByD3v&layout=donut&theme=react&bg_color=0D1117&title_color=4ECDC4&icon_color=667eea&text_color=ffffff&border_color=30363d&hide_border=false&border_radius=15&langs_count=8&custom_title=Technology%20Distribution"
-      alt="Top Languages Pie Chart"
-      width="320"
-      style="border-radius:15px; box-shadow:0 6px 15px rgba(0,0,0,0.15); display:block; margin:0 auto;"
-    />
-  </div>
-
-</div>
-
-
-## GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=CodeByD3v&theme=discord&no-frame=true&row=2&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" /> 
+
+## ◈ THE CONSTELLATION OF SKILLS ◈
+
+*All technologies — one unified starfield*
+
+<br/>
+
+<img width="1000" alt="Skill icons" src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,tailwind,fastapi,flask,mysql,postgres,supabase,tensorflow,pytorch,sklearn,opencv,git,github,vscode,postman,linux,docker,npm,gcp,azure,aws,react,mongodb,redis,bash,sqlalchemy,pandas,jupyter,numpy&perline=14"/>
+
 </div>
 
 ---
 
-## 🌐 Let's Connect!
+<div align="center">
 
-<p align="center">
-  <a href="mailto:pdevanand910@gmail.com" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
-  </a>
-  <a href="https://www.linkedin.com/in/devanand-puzhakkool" target="_blank" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://x.com/Devanan91022139?t=1VeXJSPomKsj87FpjKblqQ&s=09" target="_blank" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/PROFILE-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Badge"/>
-  </a>
-</p>
+## ◈ RESEARCH TRANSMISSIONS ◈
+
+| Mission | Objective | Discovery | Signal Strength |
+|:---:|:---:|:---:|:---:|
+| **Swiggy Analytics** | High-value customer segments | Top 5% users → 50% revenue | +30% retention |
+| **Zomato Profitability** | Restaurant partnership optimization | Micro-cuisines yield 4× margins | +20% expansion |
+| **Sentiment Engine** | NLP review classification | 94% accuracy on food signals | Real-time intel |
+
+</div>
 
 ---
 
-<div align="center" style="margin-top: 25px;">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula&quote=Those%20who%20can%20imagine%20anything,%20can%20create%20the%20impossible&author=Alan%20Turing" alt="Inspirational Quote" style="max-width: 700px;" />
+<div align="center">
 
- <img src="https://readme-jokes.vercel.app/api?theme=dracula&hideBorder" alt="Joke Card" style="margin-top: 12px;" /> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer" alt="Footer" style="margin-top: 30px;" /> </div> 
+## ◈ STAR SYSTEMS (PROJECTS) ◈
+
+<a href="https://github.com/CodeByD3v/ml-projects">
+<img src="https://github-readme-stats-clone-sigma.vercel.app/api/pin/?username=CodeByD3v&repo=ml-projects&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&cache_seconds=60"/>
+</a>
+&nbsp;
+<a href="https://github.com/CodeByD3v/Network-Analysis">
+<img src="https://github-readme-stats-clone-sigma.vercel.app/api/pin/?username=CodeByD3v&repo=Network-Analysis&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&cache_seconds=60"/>
+</a>
+&nbsp;
+<a href="https://github.com/Aamod007/Cyber-Defence">
+<img src="https://github-readme-stats-clone-sigma.vercel.app/api/pin/?username=Aamod007&repo=Cyber-Defence&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&cache_seconds=60"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ ORBITAL STATS ◈
+
+<img src="https://github-readme-stats-clone-sigma.vercel.app/api?username=CodeByD3v&show_icons=true&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&ring_color=7c3aed&custom_title=✦%20Mission%20Control%20Stats&cache_seconds=60" height="185"/>
+&nbsp;
+<img src="https://streak-stats.demolab.com?user=CodeByD3v&theme=midnight-purple&hide_border=true&border_radius=18&background=0a0a2e&ring=7c3aed&fire=c084fc&currStreakLabel=a78bfa&sideLabels=a78bfa&currStreakNum=c0c0ff&sideNums=c0c0ff&dates=8888ff" height="185"/>
+&nbsp;
+<img src="https://github-readme-stats-clone-sigma.vercel.app/api/top-langs/?username=CodeByD3v&layout=pie&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&text_color=c0c0ff&langs_count=8&custom_title=✦%20Language%20Nebula&cache_seconds=60" height="250"/>
+
+</div>
+
+
+
+---
+
+<div align="center">
+
+## ◈ CONTRIBUTION ACTIVITY ◈
+
+*GitHub contributions over time*
+
+<!-- Contribution Snake - Requires GitHub workflow setup. See: https://github.com/Platane/snk -->
+<!-- <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/output/github-snake.svg"/>
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/output/github-snake.svg" width="95%"/>
+</picture> -->
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CodeByD3v&bg_color=0a0a2e&color=a78bfa&line=7c3aed&point=c084fc&area_color=2d0b5e&area=true&hide_border=true&radius=12&custom_title=✦%20Orbital%20Activity%20Graph" width="95%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ OPEN A CHANNEL ◈
+
+<br/>
+
+<a href="mailto:pdevanand910@gmail.com">
+<img src="https://img.shields.io/badge/◈%20EMAIL-0a0a2e?style=for-the-badge&logo=gmail&logoColor=c084fc&labelColor=0a0a2e&color=2d0b5e"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/devanand-puzhakkool" target="_blank">
+<img src="https://img.shields.io/badge/◈%20LINKEDIN-0a0a2e?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0a0a2e&color=2d0b5e"/>
+</a>
+&nbsp;
+<a href="https://x.com/Devanan91022139" target="_blank">
+<img src="https://img.shields.io/badge/◈%20X%20(TWITTER)-0a0a2e?style=for-the-badge&logo=x&logoColor=c0c0ff&labelColor=0a0a2e&color=2d0b5e"/>
+</a>
+&nbsp;
+<a href="https://kaggle.com/CodeByD3v" target="_blank">
+<img src="https://img.shields.io/badge/◈%20KAGGLE-0a0a2e?style=for-the-badge&logo=kaggle&logoColor=8888ff&labelColor=0a0a2e&color=2d0b5e"/>
+</a>
+
+<br/><br/>
+
+```
+  ✦ · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
+      "Those who can imagine anything, can create
+                   the impossible."
+                                        — Alan Turing
+  ✦ · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
+```
+
+<br/>
+
+<!-- Footer -->
+<img width="100%" alt="Cosmic footer" src="https://capsule-render.vercel.app/api?type=wave&color=0:2d0b5e,40:1a1a6e,70:0d1b4b,100:0a0a2e&height=160&section=footer&reversal=true"/>
+
+</div>
+
+
+<!-- Contribution Snake - Requires GitHub workflow setup. See: https://github.com/Platane/snk -->
+<!-- <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/output/github-snake.svg"/>
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/output/github-snake.svg" width="95%"/>
+</picture> -->
