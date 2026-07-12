@@ -1,0 +1,65 @@
+<svg width="720" height="200" viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="quoteBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a2e"/>
+      <stop offset="50%" stop-color="#0d1b4b"/>
+      <stop offset="100%" stop-color="#1a1a6e"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa">
+        <animate attributeName="stop-color" values="#a78bfa;#c084fc;#7c3aed;#a78bfa" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#c084fc">
+        <animate attributeName="stop-color" values="#c084fc;#7c3aed;#a78bfa;#c084fc" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7c3aed">
+        <animate attributeName="stop-color" values="#7c3aed;#a78bfa;#c084fc;#7c3aed" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="712" height="192" rx="20" fill="url(#quoteBg)"/>
+
+  <!-- breathing glow border -->
+  <rect x="4" y="4" width="712" height="192" rx="20" fill="none"
+        stroke="url(#borderGlow)" stroke-width="2.5" filter="url(#softGlow)">
+    <animate attributeName="stroke-width" values="1.5;3;1.5" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- crisp inner border -->
+  <rect x="4" y="4" width="712" height="192" rx="20" fill="none" stroke="#3d2f7a" stroke-width="1"/>
+
+  <!-- corner accents -->
+  <g stroke="#c084fc" stroke-width="1.5" opacity="0.8">
+    <path d="M 24 24 L 24 40 M 24 24 L 40 24"/>
+    <path d="M 696 24 L 696 40 M 696 24 L 680 24"/>
+    <path d="M 24 176 L 24 160 M 24 176 L 40 176"/>
+    <path d="M 696 176 L 696 160 M 696 176 L 680 176"/>
+  </g>
+
+  <!-- drifting stars inside the card -->
+  <g fill="#c0c0ff">
+    <circle cx="60" cy="45" r="1"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="655" cy="50" r="1.1"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="90" cy="150" r="1"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="630" cy="155" r="1.1"><animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- diamond flourishes -->
+  <text x="360" y="55" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#8888ff" letter-spacing="6">✦ · · · · · · · · · · · · · · · · · · · ✦</text>
+
+  <text x="360" y="100" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#e0d9ff">"Those who can imagine anything, can create</text>
+  <text x="360" y="128" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="21" fill="#e0d9ff">the impossible."</text>
+
+  <text x="360" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#a78bfa">— Alan Turing</text>
+
+  <text x="360" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#8888ff" letter-spacing="6">✦ · · · · · · · · · · · · · · · · · · · ✦</text>
+</svg>
