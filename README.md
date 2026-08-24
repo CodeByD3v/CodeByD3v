@@ -47,7 +47,7 @@ class DevanandPuzhakkool:
     designation  = "Aspiring Data Scientist & Entrepreneur"
     mission      = "Transform data into decisions, models into impact"
 
-    arsenal      = ["Deep Learning", "Data Engineering", "AI/ML Research"]
+    arsenal      = ["Deep Learning", "Data Engineering", "AI/ML Research" , "Agentic Engineering"]
     currently    = "Charting unexplored territories in LLMs & MLOps"
     signal       = "Open to collaborations across the galaxy"
     transmission = "I debug with coffee and deploy with dreams"
@@ -82,18 +82,14 @@ class DevanandPuzhakkool:
 
 ## ◈ STAR SYSTEMS (PROJECTS) ◈
 
-<a href="https://github.com/CodeByD3v/Janus">
-<img border="0" style="text-decoration:none;" src="https://github-readme-stats-clone-sigma.vercel.app/api/pin/?username=CodeByD3v&repo=Janus&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&cache_seconds=60"/>
-</a>
-&nbsp;
-<a href="https://github.com/CodeByD3v/CiteFlow">
-<img border="0" style="text-decoration:none;" src="https://github-readme-stats-clone-sigma.vercel.app/api/pin/?username=CodeByD3v&repo=CiteFlow&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&cache_seconds=60"/>
-</a>
- &nbsp;
-<a href="https://github.com/Aamod007/Cyber-Defence">
-<img src="https://github-readme-stats-clone-sigma.vercel.app/api/pin/?username=Aamod007&repo=Cyber-Defence&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&cache_seconds=60"/>
-</a>
-</div>
+<!-- Janus -->
+<img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=CodeByD3v&repo=Janus&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff"/>
+
+<!-- CiteFlow -->
+<img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=CodeByD3v&repo=CiteFlow&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff"/>
+
+<!-- Cyber Defence -->
+<img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Aamod007&repo=Cyber-Defence&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff"/>
 
 ---
 
@@ -101,11 +97,10 @@ class DevanandPuzhakkool:
 
 ## ◈ ORBITAL STATS ◈
 
-<img src="https://github-readme-stats-clone-sigma.vercel.app/api/top-langs/?username=CodeByD3v&layout=pie&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&text_color=c0c0ff&langs_count=8&custom_title=✦%20Language%20Nebula&cache_seconds=60" height="250"/>
-<img src="https://streak-stats.demolab.com?user=CodeByD3v&theme=midnight-purple&hide_border=true&border_radius=18&background=0a0a2e&ring=7c3aed&fire=c084fc&currStreakLabel=a78bfa&sideLabels=a78bfa&currStreakNum=c0c0ff&sideNums=c0c0ff&dates=8888ff" height="185"/>
-<img src="https://github-readme-stats-clone-sigma.vercel.app/api?username=CodeByD3v&show_icons=true&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&ring_color=7c3aed&custom_title=✦%20Mission%20Control%20Stats&cache_seconds=60" height="185"/>
-&nbsp;
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=CodeByD3v&layout=pie&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&text_color=c0c0ff&langs_count=8&custom_title=✦%20Language%20Nebula"/>
 
+<img src="https://github-readme-stats-fast.vercel.app/api?username=CodeByD3v&show_icons=true&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&ring_color=7c3aed&custom_title=✦%20Mission%20Control%20Stats"/>
+&nbsp;
 
 </div>
 
