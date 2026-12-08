@@ -20,12 +20,12 @@ Computer science student working at the intersection of AI engineering, agentic 
 
 ### 02 — Working materials
 
-| Domain | Technologies |
-| :--- | :--- |
-| Intelligent systems | Python · PyTorch · TensorFlow · Scikit-learn · RAG · MCP |
-| Backend & data | FastAPI · Flask · PostgreSQL · Redis · SQLAlchemy · Pandas · NumPy |
-| Infrastructure | Docker · Linux · Git · GitHub Actions |
-| Interfaces | JavaScript · TypeScript · React · HTML · CSS |
+<div align="center">
+
+<img width="850" alt="Technology Stack" src="https://go-skill-icons.vercel.app/api/icons?i=python,java,pytorch,tensorflow,scikitlearn,opencv,pandas,numpy,jupyter,fastapi,flask,postgres,mysql,duckdb,mongodb,redis,supabase,sqlalchemy,docker,linux,bash,git,github,githubactions,aws,gcp,azure,js,ts,react,html,css,tailwind,npm,vscode,postman&perline=12&theme=dark"/>
+
+
+</div>
 
 ### 03 — A record of making
 
@@ -36,5 +36,3 @@ Computer science student working at the intersection of AI engineering, agentic 
 ---
 
 **Build. Evaluate. Refine.**
-
-<sub>FIELD NOTES / CodeByD3v / Engineering in progress.</sub>
