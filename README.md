@@ -1,166 +1,48 @@
 <div align="center">
-
-<!-- ═══════════════════════════════════════════════════ -->
-<!--                  COSMIC HEADER                     -->
-<!-- ═══════════════════════════════════════════════════ -->
-
-<img width="100%" alt="Cosmic header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a2e,30:0d1b4b,60:1a1a6e,100:2d0b5e&height=300&section=header&text=DEVANAND%20PUZHAKKOOL&fontSize=42&fontColor=c0c0ff&animation=twinkling&fontAlignY=38&desc=◈%20Data%20Scientist%20%20✦%20%20ML%20Engineer%20%20✦%20%20Digital%20Architect%20◈&descAlignY=55&descSize=15&descColor=8888ff"/>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="90"/>
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="45"/>
-<img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="45"/>
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="45"/>
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="90"/>
-
-<br/><br/>
-
-<!-- Typing animation — cosmic style -->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Navigating+the+cosmos+of+data...;Turning+raw+signals+into+intelligence...;Building+ML+systems+from+the+void...;Where+algorithms+meet+imagination" alt="Typing"/>
-
-<br/>
-
-<!-- Cosmic visitor badge -->
-<img src="https://komarev.com/ghpvc/?username=CodeByD3v&label=✦%20Cosmic%20Visitors&color=8b5cf6&style=for-the-badge&labelColor=0a0a2e" alt="Visitors"/>
-
+  <img width="100%" src="assets/cover.svg" alt="Devanand Puzhakkool — Field Notes, independent engineering"/>
 </div>
 
-<br/>
+**Building intelligent systems that hold up beyond the demo.**
 
-<div align="center">
+Computer science student working at the intersection of AI engineering, agentic systems, retrieval and backend infrastructure. Interested in the reliability, evaluation and operational design of intelligent software.
 
-```
- ✦ · · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
-       T R A N S M I S S I O N   R E C E I V E D
- ✦ · · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
-```
-
-</div>
-
-```python
-# ── SIGNAL ORIGIN: KERALA, INDIA ── SECTOR: EARTH ──────────────────────────────
-
-class DevanandPuzhakkool:
-
-    coordinates  = "Kerala, India"
-    designation  = "Aspiring Data Scientist & Entrepreneur"
-    mission      = "Transform data into decisions, models into impact"
-
-    arsenal      = ["Deep Learning", "Data Engineering", "AI/ML Research" , "Agentic Engineering"]
-    currently    = "Charting unexplored territories in LLMs & MLOps"
-    signal       = "Open to collaborations across the galaxy"
-    transmission = "I debug with coffee and deploy with dreams"
-
-    def make_contact(self):
-        return "pdevanand910@gmail.com"
-
-# ── END OF TRANSMISSION ─────────────────────────────────────────────────────────
-```
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/213911110-aedbef38-a29f-4b6b-a65c-11608b4f75a5.gif" width="90%"/>
-</div>
+[Email](mailto:pdevanand910@gmail.com) · [LinkedIn](https://www.linkedin.com/in/devanand-puzhakkool) · [X](https://x.com/Devanan91022139) · [Kaggle](https://kaggle.com/CodeByD3v)
 
 ---
 
-<div align="center">
+### 01 — Selected work / Three systems
 
-## ◈ THE CONSTELLATION OF SKILLS ◈
+[![JANUS — Adversarial multi-agent code review](assets/janus.svg)](https://github.com/CodeByD3v/Janus)
 
-*All technologies — one unified starfield*
+Multi-agent code review with executable counterexamples, MCP-enforced role separation and deterministic validation before merging.
 
-<p align="center">
-<img width="1000" alt="Skill icons" src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,tailwind,fastapi,flask,mysql,postgres,supabase,tensorflow,pytorch,sklearn,opencv,git,github,vscode,postman,linux,docker,npm,gcp,azure,aws,react,mongodb,redis,bash,sqlalchemy,pandas,jupyter,numpy&perline=14">
-</p>
+[![CITEFLOW — Grounded document intelligence](assets/citeflow.svg)](https://github.com/CodeByD3v/CiteFlow)
 
-</div>
+Hybrid BM25/dense retrieval, reciprocal rank fusion and source-grounded PDF answers with citations.
 
----
+[![CYBER DEFENCE — Applied ML team project](assets/cyber-defence.svg)](https://github.com/Aamodx6/Cyber-Defence)
 
-<div align="center">
+Collaborative ML intrusion detection system with Zeek PCAP analysis, explainable alerts and MITRE ATT&CK mapping.
 
-## ◈ STAR SYSTEMS (PROJECTS) ◈
+### 02 — Working materials
 
-<!-- Janus -->
-<img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=CodeByD3v&repo=Janus&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff"/>
+| Domain | Technologies |
+| :--- | :--- |
+| Intelligent systems | Python · PyTorch · TensorFlow · Scikit-learn · RAG · MCP |
+| Backend & data | FastAPI · Flask · PostgreSQL · Redis · SQLAlchemy · Pandas · NumPy |
+| Infrastructure | Docker · Linux · Git · GitHub Actions |
+| Interfaces | JavaScript · TypeScript · React · HTML · CSS |
 
-<!-- CiteFlow -->
-<img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=CodeByD3v&repo=CiteFlow&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff"/>
+### 03 — A record of making
 
-<!-- Cyber Defence -->
-<img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Aamod007&repo=Cyber-Defence&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff"/>
+![Contribution specimen with a mark per day and seven concentric weekday tracks](assets/activity.svg)
 
----
+![Code spectrum showing byte share across public owned non-fork repositories](assets/spectrum.svg)
 
-<div align="center">
-
-## ◈ ORBITAL STATS ◈
-
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=CodeByD3v&layout=pie&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&text_color=c0c0ff&langs_count=8&custom_title=✦%20Language%20Nebula"/>
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=CodeByD3v&show_icons=true&theme=midnight-purple&hide_border=true&border_radius=18&bg_color=0a0a2e&title_color=a78bfa&icon_color=c084fc&text_color=c0c0ff&ring_color=7c3aed&custom_title=✦%20Mission%20Control%20Stats"/>
-&nbsp;
-
-</div>
+<sub>Artwork generated from GitHub API data. The activity specimen encodes contribution counts returned by GitHub; the spectrum measures repository source bytes, not expertise.</sub>
 
 ---
 
-<div align="center">
+**Build. Evaluate. Refine.**
 
-## ◈ CONTRIBUTION ACTIVITY ◈
-
-*GitHub contributions, charted across the void*
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CodeByD3v&bg_color=0a0a2e&color=a78bfa&line=7c3aed&point=c084fc&area_color=2d0b5e&area=true&hide_border=true&radius=12&custom_title=✦%20Orbital%20Activity%20Graph" width="95%"/>
-
-<br/>
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ MISSION CONTROL: LIVE FEED ◈
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/main/mission-control.svg" width="95%" alt="Mission Control Panel"/>
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ OPEN A CHANNEL ◈
-
-<br/>
-
-<a href="mailto:pdevanand910@gmail.com">
-<img border="0" style="text-decoration:none;" src="https://img.shields.io/badge/◈%20EMAIL-0a0a2e?style=for-the-badge&logo=gmail&logoColor=c084fc&labelColor=0a0a2e&color=2d0b5e"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/devanand-puzhakkool" target="_blank">
-<img border="0" style="text-decoration:none;" src="https://img.shields.io/badge/◈%20LINKEDIN-0a0a2e?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0a0a2e&color=2d0b5e"/>
-</a>
-&nbsp;
-<a href="https://x.com/Devanan91022139" target="_blank">
-<img border="0" style="text-decoration:none;" src="https://img.shields.io/badge/◈%20X%20(TWITTER)-0a0a2e?style=for-the-badge&logo=x&logoColor=c0c0ff&labelColor=0a0a2e&color=2d0b5e"/>
-</a>
-&nbsp;
-<a href="https://kaggle.com/CodeByD3v" target="_blank">
-<img border="0" style="text-decoration:none;" src="https://img.shields.io/badge/◈%20KAGGLE-0a0a2e?style=for-the-badge&logo=kaggle&logoColor=8888ff&labelColor=0a0a2e&color=2d0b5e"/>
-</a>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/CodeByD3v/CodeByD3v/main/quote-card.svg" width="80%" alt="Quote"/>
-
-<br/>
-
-<!-- Footer -->
-<img width="100%" alt="Cosmic footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:2d0b5e,40:1a1a6e,70:0d1b4b,100:0a0a2e&height=180&section=footer&reversal=true"/>
-
-</div>
+<sub>FIELD NOTES / CodeByD3v / Engineering in progress.</sub>

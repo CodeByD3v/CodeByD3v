@@ -1,0 +1,7 @@
+# Installation
+
+Copy README.md, assets/, scripts/ and .github/workflows/refresh-specimens.yml into your public CodeByD3v/CodeByD3v profile repository. Merge with any existing workflow files; do not overwrite unrelated workflows. Commit to the default branch. In Actions, select Refresh data specimens and run it manually. It then runs weekly. The first run replaces the explicitly empty specimens with API data. The preview outside this package uses synthetic data for visual demonstration only.
+
+The workflow uses the built-in GITHUB_TOKEN with contents:write. If organization/repository policy restricts pushes or GraphQL access, the run will fail without replacing the existing assets. Review the logs and repository Actions permissions. The workflow has not been executed on your GitHub account. Do not use a broadly scoped personal token to fix it without considering public data exposure. GitHub may return anonymized contribution counts according to visibility settings. Language totals cover public owned non-fork repositories and up to 100 languages per repository. Scheduled jobs may be disabled after inactivity.
+
+For a local visual test: `python scripts/render.py --mode demo` (synthetic data, do not publish as actual activity). Reset with `python scripts/render.py --mode empty`. To generate actual data locally, set GH_TOKEN to an appropriate token and run `python scripts/render.py --mode live`.
