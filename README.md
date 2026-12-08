@@ -14,15 +14,9 @@ Computer science student working at the intersection of AI engineering, agentic 
 
 [![JANUS — Adversarial multi-agent code review](assets/janus.svg)](https://github.com/CodeByD3v/Janus)
 
-Multi-agent code review with executable counterexamples, MCP-enforced role separation and deterministic validation before merging.
-
 [![CITEFLOW — Grounded document intelligence](assets/citeflow.svg)](https://github.com/CodeByD3v/CiteFlow)
 
-Hybrid BM25/dense retrieval, reciprocal rank fusion and source-grounded PDF answers with citations.
-
 [![CYBER DEFENCE — Applied ML team project](assets/cyber-defence.svg)](https://github.com/Aamodx6/Cyber-Defence)
-
-Collaborative ML intrusion detection system with Zeek PCAP analysis, explainable alerts and MITRE ATT&CK mapping.
 
 ### 02 — Working materials
 
@@ -38,8 +32,6 @@ Collaborative ML intrusion detection system with Zeek PCAP analysis, explainable
 ![Contribution specimen with a mark per day and seven concentric weekday tracks](assets/activity.svg)
 
 ![Code spectrum showing byte share across public owned non-fork repositories](assets/spectrum.svg)
-
-<sub>Artwork generated from GitHub API data. The activity specimen encodes contribution counts returned by GitHub; the spectrum measures repository source bytes, not expertise.</sub>
 
 ---
 
