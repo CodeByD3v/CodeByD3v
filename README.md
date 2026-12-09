@@ -35,4 +35,6 @@ Computer science student working at the intersection of AI engineering, agentic 
 
 ---
 
-**Build. Evaluate. Refine.**
+<div align="center">
+  <img width="100%" src="assets/quote.png" alt="Those who can imagine anything can create the impossible — Alan Turing"/>
+</div>
